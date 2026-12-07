@@ -169,6 +169,9 @@ The `use-make` input is optional as well and defaults to `false`. If set to `tru
 ## Green DiSC toolkit
 Actions for the [Green DiSC toolkit](https://github.com/neuroinformatics-unit/greendisc-toolkit), which helps research groups gather and review evidence for Green DiSC certification: see [`greendisc_toolkit/`](greendisc_toolkit/README.md).
 
+> [!WARNING]
+> **Experimental:** the Green DiSC toolkit actions' inputs and outputs may change in a minor release; pin them to an exact release (e.g. `@v3.2.0`) rather than `@v3`.
+
 ## Full Workflows
 * An example workflow, including linting, testing and release can be found at [example_test_and_deploy.yml](./example_test_and_deploy.yml).
 * An example workflow, for building and deploying documentation can be found at [example_build_and_deploy_docs.yml](./example_docs_build_and_deploy.yml).

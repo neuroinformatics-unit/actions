@@ -2,6 +2,9 @@
 
 Composite actions used by the [Green DiSC toolkit](https://github.com/neuroinformatics-unit/greendisc-toolkit) template, which helps research groups and teams gather and organise evidence for [Green DiSC](https://github.com/Cambridge-Sustainable-Computing-Lab/greenDiSC) certification.
 
+> [!WARNING]
+> **Experimental:** the Green DiSC toolkit actions' inputs and outputs may change in a minor release; pin them to an exact release (e.g. `@v3.2.0`) rather than `@v3`.
+
 | Action | Purpose |
 |---|---|
 | [`sync_criteria`](sync_criteria/README.md) | Generate `criteria.yml` from the upstream Green DiSC criteria |
